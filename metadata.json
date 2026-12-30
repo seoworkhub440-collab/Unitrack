@@ -1,0 +1,6 @@
+{
+  "name": "UniTrack - Smart University Face Attendance",
+  "description": "University face-verified attendance system for Data Science and Artificial Intelligence departments with live liveness checks, timetable enforcement, leave workflows, and institutional reporting.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
