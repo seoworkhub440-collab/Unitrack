@@ -92,6 +92,15 @@ export function StudentsTab({
     return () => stopCamera();
   }, [stopCamera]);
 
+  // The <video> element only exists after cameraActive is true, so attach the stream here.
+  useEffect(() => {
+    const video = videoRef.current;
+    if (cameraActive && video && streamRef.current) {
+      video.srcObject = streamRef.current;
+      video.play().catch(() => {});
+    }
+  }, [cameraActive]);
+
   const filtered = students.filter((s) => {
     if (classFilter && s.classId !== classFilter) return false;
     if (search.trim()) {
